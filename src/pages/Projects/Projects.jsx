@@ -21,7 +21,7 @@ const projects = [
     description:
       "A microservices-based airline management backend built with Node.js, Express.js, and MySQL, featuring an API Gateway, asynchronous messaging with RabbitMQ, email notifications, and cloud deployment on AWS EC2 with auto scaling and horizontal scaling.",
     src: "airline.jpg",
-    link: "https://i.postimg.cc/wjvCgVJd/AirlineManagementSystem.png",
+    link: "https://i.ibb.co/v62BqJMk/Air-Line-Backend.png",
     color: "#8f89ff",
     githubLink: "https://github.com/kakusingh120/AirlineManagementSystem.git",
     liveLink: "",
