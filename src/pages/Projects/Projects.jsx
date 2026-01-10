@@ -3,54 +3,23 @@ import { useTransform, motion, useScroll } from "framer-motion";
 import { useRef, useEffect } from "react";
 import PropTypes from "prop-types";
 
-// const projects = [
-//   {
-//     title: "Olova! A Lightweight JavaScript Library",
-//     description:
-//       "A lightweight JavaScript library for creating beautiful, responsive UI components.",
-//     src: "rock.jpg",
-//     link: "https://i.postimg.cc/DwgWTfP0/Annotation-2025-03-19-113338.png",
-//     color: "#5196fd",
-//     githubLink: "https://github.com/olovajs/olova",
-//     liveLink: "https://olova.js.org/",
-//   },
-//   {
-//     title: "A sleek portfolio built with React and Tailwind CSS ",
-//     description:
-//       "A sleek portfolio built with React and Tailwind CSS to showcase your skills, projects, and experience in a modern design.",
-//     src: "tree.jpg",
-//     link: "https://i.postimg.cc/J75CKyrs/Annotation-2025-04-01-203959.png",
-//     color: "#8f89ff",
-//     githubLink: "https://github.com/seraprogrammer/portfolio",
-//     liveLink: "https://codervai.vercel.app",
-//   },
-//   {
-//     title: "🚀 CodeWhisperer",
-//     description:
-//       "🚀 CodeWhisperer A powerful online code editor built with React and Tailwind CSS. Featuring real-time code execution, syntax highlighting, multi-language support, and a sleek UI. Start coding instantly! 💻✨",
-//     src: "water.jpg",
-//     link: "https://i.postimg.cc/J4jPVFY0/Annotation-2025-04-01-204723.png",
-//     color: "#fff",
-//     githubLink: "https://github.com/seraprogrammer/codewhisperer",
-//     liveLink: "https://codewhisperer.vercel.app/",
-//   },
-//   {
-//     title: "CodeKori 🔥",
-//     description:
-//       "CodeKori is a powerful online code editor built with React and Tailwind CSS. Featuring real-time code execution, syntax highlighting, multi-language support, and a sleek UI. Start coding instantly! 💻✨",
-//     src: "house.jpg",
-//     link: "https://i.postimg.cc/cHQr4fpR/Annotation-2025-04-01-205350.png",
-//     color: "#ed649e",
-//     githubLink: "https://github.com/seraprogrammer/CodeKori",
-//     liveLink: "https://codekori.js.org",
-//   },
-// ];
+
 
 const projects = [
   {
+    title: "💻 ExceHub – Code Execution Platform",
+    description:
+      "A backend-focused code execution platform inspired by LeetCode and Codeforces, featuring containerized execution with Dockerode, asynchronous processing using BullMQ and Redis, real-time updates via Socket.IO, and scalable backend services built with Node.js and MongoDB.",
+    src: "execode.jpg",
+    link: "https://i.ibb.co/yF5Z4dx8/Exec-Hub.png",
+    color: "#ed649e",
+    githubLink: "https://github.com/krishsingh120/ExceHub-Coding-Platform",
+    liveLink: "",
+  },
+  {
     title: "✈️ Airline Management System – Microservices Backend",
     description:
-      "A scalable backend system designed with Node.js, Express.js, and MySQL following a microservices architecture. Supports real-time flight search, booking, and cancellations with AWS EC2 deployment and load balancing.",
+      "A microservices-based airline management backend built with Node.js, Express.js, and MySQL, featuring an API Gateway, asynchronous messaging with RabbitMQ, email notifications, and cloud deployment on AWS EC2 with auto scaling and horizontal scaling.",
     src: "airline.jpg",
     link: "https://i.postimg.cc/wjvCgVJd/AirlineManagementSystem.png",
     color: "#8f89ff",
@@ -76,16 +45,6 @@ const projects = [
     color: "#5196fd",
     githubLink: "https://github.com/kakusingh120/Scatch.git",
     liveLink: "https://scatch-j4jn.onrender.com/",
-  },
-  {
-    title: "💻 ExceHub – Code Execution Platform",
-    description:
-      "A microservices-based code execution platform inspired by LeetCode and Codeforces. Includes scalable APIs for problem management, code execution, and user submissions using Node.js, Express.js, Kafka, and MongoDB.",
-    src: "execode.jpg",
-    link: "https://i.postimg.cc/Yqxx6Mwy/ExecHub.png",
-    color: "#ed649e",
-    githubLink: "https://github.com/krishsingh120/ExceHub-Coding-Platform",
-    liveLink: "",
   },
 ];
 

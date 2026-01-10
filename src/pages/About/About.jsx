@@ -27,48 +27,49 @@ export default function About() {
           {/* Content */}
           <div className="relative space-y-4">
             <p className="text-white">
-              Hello! I'm <span className="font-semibold">Krish Singh</span>, a
-              passionate{" "}
-              <span className="font-semibold">Full-Stack Developer</span> who
-              loves building innovative, scalable, and user-focused web
-              applications. I specialize in{" "}
+              Hello! I’m <span className="font-semibold">Krish Singh</span>, a{" "}
               <span className="font-semibold">
-                Node.js, Express.js, React.js, and MongoDB
+                backend-focused Software Developer
               </span>{" "}
-              to craft robust systems that combine clean design with powerful
-              backend logic.
+              who enjoys building scalable, reliable, and performance-driven
+              applications. I primarily work with{" "}
+              <span className="font-semibold">
+                Node.js, Express.js, MongoDB, and React.js
+              </span>{" "}
+              to design clean APIs, robust services, and maintainable system
+              architectures.
             </p>
 
             <p className="text-white">
-              I've developed and deployed production-grade projects, including
-              the{" "}
+              I’ve engineered production-grade backend systems like the{" "}
               <span className="font-semibold">
-                Official IIIT Nagpur Website
+                ExecHub microservices platform
               </span>
-              , full-stack SaaS platforms, and e-commerce web apps with{" "}
+              , implementing{" "}
               <span className="font-semibold">
-                scalable microservices
+                RESTful APIs, authentication and authorization, inter-service
+                communication, and asynchronous job processing
               </span>{" "}
-              and RESTful APIs. My goal is to create seamless, high-performance
-              solutions that empower both users and developers.
+              at scale, along with other service-based and full-stack
+              applications.
             </p>
 
             <div className="pt-6">
               <blockquote className="border-l-4 border-gray-300 pl-4">
                 <p className="text-white">
-                  I’m a lifelong learner and innovator, continuously exploring{" "}
+                  I’m a continuous learner, actively diving deeper into{" "}
                   <span className="font-semibold">
                     Cloud, DevOps, and Distributed Systems
                   </span>{" "}
-                  to bridge the gap between frontend creativity and backend
-                  efficiency. I enjoy leading teams, optimizing performance, and
-                  designing scalable architectures that deliver real-world
-                  impact.
+                  — exploring Docker, AWS, CI/CD pipelines, message queues, and
+                  system scalability. I enjoy optimizing performance, designing
+                  fault-tolerant systems, and building backend architectures
+                  that work reliably in real-world production environments.
                 </p>
 
                 <div className="mt-6 space-y-3">
                   <cite className="block font-medium text-white">
-                    Krish Singh, Full-Stack Developer
+                    Krish Singh, Full-Stack Software Developer
                   </cite>
 
                   <div className="flex items-center gap-2">
@@ -79,7 +80,7 @@ export default function About() {
                       loading="lazy"
                     />
                     <span className="text-white">
-                      Building Scalable Web Experiences
+                      Problem Solving • Scalable Systems • Cloud-Native Apps
                     </span>
                   </div>
                 </div>
